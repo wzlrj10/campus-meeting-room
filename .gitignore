@@ -1,0 +1,32 @@
+﻿# 构建产物与依赖
+**/target/
+**/dist/
+**/node_modules/
+
+# 运行时文件
+**/uploads/
+*.log
+
+# 本地配置
+.env
+.env.*
+!.env.example
+
+# IDE 与操作系统文件
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# 本地工作目录与实训报告
+.agents/
+.impeccable/
+.superpowers/
+reports/
+
+# 临时测试输出
+*-test-out.txt
+*-test-err.txt
+*-build-out.txt
+*-build-err.txt
