@@ -1,4 +1,4 @@
-﻿# 构建产物与依赖
+# 构建产物与依赖
 **/target/
 **/dist/
 **/node_modules/
@@ -23,6 +23,7 @@ Thumbs.db
 .agents/
 .impeccable/
 .superpowers/
+docs/superpowers/
 reports/
 
 # 临时测试输出
